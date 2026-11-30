@@ -1,4 +1,4 @@
-# No One Arrives
+# Empty Terminus
 
 A FluffVN visual novel in development, built on Ren'Py with the FluffVN engine layer.
 
