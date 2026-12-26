@@ -1,0 +1,196 @@
+{
+  "applied_at": "2026-11-30T21:08:57+08:00",
+  "engine_build": "20260027",
+  "engine_version": "1.2.3-beta",
+  "file_count": 37,
+  "files": [
+    {
+      "relpath": "adapter/fluffvn_wide_aspect.rpy",
+      "sha256": "4023ffd8660f1a6f6cef1351ac9b4a8fd02bc730c14e49e57db3c9744b9eb189",
+      "size_bytes": 17856
+    },
+    {
+      "relpath": "core/00_flavor.rpy",
+      "sha256": "167a828b8a4cbc42654b3c2885442c399477758271c93ec2b5b30ec70034fcb2",
+      "size_bytes": 3931
+    },
+    {
+      "relpath": "core/10_ui_adaptive.rpy",
+      "sha256": "b71be42a078bd335b35684f56d1c908e018d12583cf3bb3600a71aa11216b79c",
+      "size_bytes": 13797
+    },
+    {
+      "relpath": "core/20_ui_tokens.rpy",
+      "sha256": "589b8601f6b0d94990e235663018ca4164c6f27a76f4e3e331ae1ed5eacdf624",
+      "size_bytes": 1749
+    },
+    {
+      "relpath": "core/30_ui_text_policy.rpy",
+      "sha256": "4e0734a2f02a5ff7c1c0d0c38832aa09ca72204837abb47328c07dbf80a8fb02",
+      "size_bytes": 546
+    },
+    {
+      "relpath": "core/40_ui_state.rpy",
+      "sha256": "75e79f4c41071ee309902d36c51da7ed582fee8e5848a3ba9925f6014b6247df",
+      "size_bytes": 7601
+    },
+    {
+      "relpath": "core/50_ui_version.rpy",
+      "sha256": "68f2d0289601577da3ae8b7134f5604597e1f0500d6bb5acb12fcb522d9be2e8",
+      "size_bytes": 2672
+    },
+    {
+      "relpath": "modules/characters_vn8_preload.rpy",
+      "sha256": "605de29d732fcc17a1e561304df0a8ae0ef6c3f47688b4aea9c99974b1020646",
+      "size_bytes": 624
+    },
+    {
+      "relpath": "modules/ui_about.rpy",
+      "sha256": "9290beebcf7c56abbf37afee77878ea26e1b4b83880a573727d2fff537763f12",
+      "size_bytes": 11834
+    },
+    {
+      "relpath": "modules/ui_ambience.rpy",
+      "sha256": "7d16ce0402764128d64d33061da1e358d8db11e35426a35b8794dba97f014876",
+      "size_bytes": 2724
+    },
+    {
+      "relpath": "modules/ui_audio.rpy",
+      "sha256": "15b4c3216d4b54e6b40faae1f09ff2a284aff6414b5f262b77b8642037f3162f",
+      "size_bytes": 5719
+    },
+    {
+      "relpath": "modules/ui_backgrounds.rpy",
+      "sha256": "b193fd697178c0030a64ba03a80065a685c05daba3a9224a41e7f3c6fe2421cb",
+      "size_bytes": 878
+    },
+    {
+      "relpath": "modules/ui_camera.rpy",
+      "sha256": "91dd8ef630f81c75886fd8a40d8839fba78c7a11b1706a43169539f32d82ac7c",
+      "size_bytes": 946
+    },
+    {
+      "relpath": "modules/ui_cg.rpy",
+      "sha256": "167d9ff778975f87ef423ebef2f218ad55000686e369f007ce27036ce1283b59",
+      "size_bytes": 4758
+    },
+    {
+      "relpath": "modules/ui_chapters.rpy",
+      "sha256": "cb4b1727781ee9e1ebdc62029cb714f55e1a09fdf291e2bfc1388f8f35cc9ecf",
+      "size_bytes": 2598
+    },
+    {
+      "relpath": "modules/ui_characters.rpy",
+      "sha256": "445a249201cedb40e985585a63fefd7fe4ea4ec040769d9612c62ee49682bfb9",
+      "size_bytes": 109
+    },
+    {
+      "relpath": "modules/ui_choice.rpy",
+      "sha256": "55aaf75853bd605429c95d2168256ca6e2b8ff3f9864c5b628d441f3afb733b0",
+      "size_bytes": 4493
+    },
+    {
+      "relpath": "modules/ui_disclaimer.rpy",
+      "sha256": "29ec5b3182b6e4a0b0a6d8b5670d426f9b6327a940b96ad3bd04b659aa43c5a2",
+      "size_bytes": 6772
+    },
+    {
+      "relpath": "modules/ui_gallery.rpy",
+      "sha256": "97dcf4c1a6067e0b8bb0530a0071aed0c706c255b53ee7508290ff3b65d80e5c",
+      "size_bytes": 4180
+    },
+    {
+      "relpath": "modules/ui_glass.rpy",
+      "sha256": "d1fc58817f2c990d36f7c77de9a96b0749b74cf292c27224bd3d2bb3a784caaa",
+      "size_bytes": 2420
+    },
+    {
+      "relpath": "modules/ui_guisupport.rpy",
+      "sha256": "82bcbd978f1f2c7feb6eb262f13ebe6752a953c986450508b8f5820e60f81c96",
+      "size_bytes": 529
+    },
+    {
+      "relpath": "modules/ui_help.rpy",
+      "sha256": "8dc014a3cc62236d0140efeebf8461c2f3378a6bcacf8ee09d249db4d9a6a0ec",
+      "size_bytes": 1950
+    },
+    {
+      "relpath": "modules/ui_history.rpy",
+      "sha256": "e3bb6f8063b0467d452056157170ebb4d93cb4bbe38d3cf8a5da1cec8507c155",
+      "size_bytes": 2085
+    },
+    {
+      "relpath": "modules/ui_hud.rpy",
+      "sha256": "2e3c65ae7b3d830781016a1c71c411a9f2993047b1b2942e18b2f57062bd9638",
+      "size_bytes": 13372
+    },
+    {
+      "relpath": "modules/ui_loading.rpy",
+      "sha256": "da00e45d75c89ae5b7a63d1a1c7839acc186516280c8197b2cddfb9dcdcfafae",
+      "size_bytes": 2190
+    },
+    {
+      "relpath": "modules/ui_logo.rpy",
+      "sha256": "a83418a93ccca85347f7b4b7b228f37e02c52eb36dc531e01b3edacab73e7680",
+      "size_bytes": 2079
+    },
+    {
+      "relpath": "modules/ui_mainmenu.rpy",
+      "sha256": "cbbcb7e9acdb439d887a22aab1920e0d7acd6cab2eee2136706e8df39bfbab3b",
+      "size_bytes": 11812
+    },
+    {
+      "relpath": "modules/ui_motion.rpy",
+      "sha256": "f56675b7f892d795d98cc63e5a495fc99a3bc3ca790139ac944ef6cc9b6dc36d",
+      "size_bytes": 3258
+    },
+    {
+      "relpath": "modules/ui_name.rpy",
+      "sha256": "c53f07cfec5859baf562682c72f55a379f5ef1755a336bf685b1f28cdd5d6705",
+      "size_bytes": 3020
+    },
+    {
+      "relpath": "modules/ui_preferences.rpy",
+      "sha256": "7ba74a3611d0fbce7280553f6674b499ffeec41a47ead714122eb4b79ae175ae",
+      "size_bytes": 11617
+    },
+    {
+      "relpath": "modules/ui_radius.rpy",
+      "sha256": "ca1ae64794a892c9490d07a6ab23664fe1f9d75f9e1f2d60fd69a1e63dcc13ed",
+      "size_bytes": 1642
+    },
+    {
+      "relpath": "modules/ui_saveload.rpy",
+      "sha256": "e5a56ba1d5072b7a675d25492b47e517aa59883a33aa9bd0fed667fa34e7e299",
+      "size_bytes": 7011
+    },
+    {
+      "relpath": "modules/ui_settings_skin.rpy",
+      "sha256": "6c15952f8ea639055337b2d57a7a9d7938fd523242db71bc5c6ac539763b990c",
+      "size_bytes": 2312
+    },
+    {
+      "relpath": "modules/ui_shell.rpy",
+      "sha256": "1247ae5056d39d971767ded025bf2df736d75b7dd915111c13e0c37e5bda1781",
+      "size_bytes": 7964
+    },
+    {
+      "relpath": "modules/ui_stage.rpy",
+      "sha256": "6524224ba382b1ccee00ad0f68c8f952fea80e7e49fbf096a3fc3012ea317086",
+      "size_bytes": 21738
+    },
+    {
+      "relpath": "modules/ui_theme.rpy",
+      "sha256": "3307c6440b77ee62b204971aa32333c8d417fe87b0e0ae2bdfe0ef33b6fb8969",
+      "size_bytes": 6460
+    },
+    {
+      "relpath": "modules/ui_typing.rpy",
+      "sha256": "1f8c1107f48afd26b932cdcec0762039371d7097501d80ff3cf127eaca442005",
+      "size_bytes": 1587
+    }
+  ],
+  "slug": "wurendaozhan",
+  "target_game_dir": "L:\\AI\\FurryVN\\VN8_无人到站\\game",
+  "seed": "VN4_洛瑟兰王庭"
+}

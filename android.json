@@ -1,0 +1,27 @@
+{
+    "expansion": false,
+    "google_play_key": null,
+    "google_play_salt": null,
+    "heap_size": null,
+    "icon_name": "\u65e0\u4eba\u5230\u7ad9 \u00b7 Empty Terminus",
+    "include_pil": false,
+    "include_sqlite": false,
+    "key_alias": "emptyterminus",
+    "key_password": "__PENDING__",
+    "keystore": "D:/Desktop/JAVAKS/sukavn-key/EmptyTerminus-key.jks",
+    "keystore_password": "__PENDING__",
+    "layout": null,
+    "name": "\u65e0\u4eba\u5230\u7ad9 \u00b7 Empty Terminus",
+    "numeric_version": 12802,
+    "orientation": "sensorLandscape",
+    "package": "com.sukakanger.empty_terminus",
+    "permissions": [
+        "VIBRATE"
+    ],
+    "source": false,
+    "store": "none",
+    "update_always": true,
+    "update_icons": true,
+    "update_keystores": false,
+    "version": "1.28.2-5-beta"
+}

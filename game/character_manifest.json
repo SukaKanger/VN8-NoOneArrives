@@ -1,0 +1,1225 @@
+{
+  "schema": "fv-character-manifest/1",
+  "work_id": "VN8_无人到站",
+  "canvas": {
+    "width": 1920,
+    "height": 1080,
+    "safe_band": 1920,
+    "margin_x": 96,
+    "gap_px": 28
+  },
+  "sprite": {
+    "ref_cm": 185,
+    "target_height_px": 768,
+    "default_expr": "neutral"
+  },
+  "seating": {
+    "capacity": 4,
+    "slot_fractions": {
+      "1": [
+        0.5
+      ],
+      "2": [
+        0.3333333333333333,
+        0.6666666666666666
+      ],
+      "3": [
+        0.25,
+        0.5,
+        0.75
+      ],
+      "4": [
+        0.125,
+        0.375,
+        0.625,
+        0.875
+      ]
+    }
+  },
+  "characters": {
+    "chenglicheng": {
+      "aliases": [
+        "vn3_chenglicheng"
+      ],
+      "protag": true,
+      "height_cm": 168,
+      "order": 3,
+      "display_name": "程立诚",
+      "source": {
+        "width": 1536,
+        "height": 1536,
+        "neutral": "images/chr/chenglicheng/chenglicheng_neutral.png"
+      },
+      "bbox": {
+        "source_px": [
+          327,
+          94,
+          881,
+          1425
+        ],
+        "norm": [
+          0.2129,
+          0.0612,
+          0.5736,
+          0.9277
+        ],
+        "per_expr": {
+          "angry": {
+            "source_px": [
+              327,
+              94,
+              881,
+              1425
+            ],
+            "norm": [
+              0.2129,
+              0.0612,
+              0.5736,
+              0.9277
+            ]
+          },
+          "confident": {
+            "source_px": [
+              327,
+              94,
+              881,
+              1425
+            ],
+            "norm": [
+              0.2129,
+              0.0612,
+              0.5736,
+              0.9277
+            ]
+          },
+          "neutral": {
+            "source_px": [
+              327,
+              94,
+              881,
+              1425
+            ],
+            "norm": [
+              0.2129,
+              0.0612,
+              0.5736,
+              0.9277
+            ]
+          },
+          "sad": {
+            "source_px": [
+              327,
+              94,
+              881,
+              1425
+            ],
+            "norm": [
+              0.2129,
+              0.0612,
+              0.5736,
+              0.9277
+            ]
+          },
+          "serious": {
+            "source_px": [
+              327,
+              94,
+              881,
+              1425
+            ],
+            "norm": [
+              0.2129,
+              0.0612,
+              0.5736,
+              0.9277
+            ]
+          },
+          "surprised": {
+            "source_px": [
+              327,
+              94,
+              881,
+              1425
+            ],
+            "norm": [
+              0.2129,
+              0.0612,
+              0.5736,
+              0.9277
+            ]
+          }
+        }
+      },
+      "bust": {
+        "anchor_norm": [
+          0.4997,
+          0.2096
+        ],
+        "crop_source_px": [
+          506,
+          61,
+          522,
+          522
+        ],
+        "crop_norm": [
+          0.3294,
+          0.0397,
+          0.3398,
+          0.3398
+        ],
+        "fit": "cover",
+        "side_px": 522
+      },
+      "legacy": {
+        "sprite_norm": [
+          325,
+          91,
+          885,
+          1430
+        ],
+        "bust_crop": [
+          441,
+          58,
+          380,
+          380
+        ]
+      }
+    },
+    "qizhiyuan": {
+      "aliases": [
+        "vn3_qizhiyuan"
+      ],
+      "protag": false,
+      "height_cm": 185,
+      "order": 0,
+      "display_name": "祁志远",
+      "source": {
+        "width": 1536,
+        "height": 1536,
+        "neutral": "images/chr/qizhiyuan/qizhiyuan_neutral.png"
+      },
+      "bbox": {
+        "source_px": [
+          410,
+          95,
+          717,
+          1424
+        ],
+        "norm": [
+          0.2669,
+          0.0618,
+          0.4668,
+          0.9271
+        ],
+        "per_expr": {
+          "angry": {
+            "source_px": [
+              410,
+              95,
+              717,
+              1424
+            ],
+            "norm": [
+              0.2669,
+              0.0618,
+              0.4668,
+              0.9271
+            ]
+          },
+          "confident": {
+            "source_px": [
+              410,
+              95,
+              717,
+              1424
+            ],
+            "norm": [
+              0.2669,
+              0.0618,
+              0.4668,
+              0.9271
+            ]
+          },
+          "neutral": {
+            "source_px": [
+              410,
+              95,
+              717,
+              1424
+            ],
+            "norm": [
+              0.2669,
+              0.0618,
+              0.4668,
+              0.9271
+            ]
+          },
+          "sad": {
+            "source_px": [
+              410,
+              95,
+              717,
+              1424
+            ],
+            "norm": [
+              0.2669,
+              0.0618,
+              0.4668,
+              0.9271
+            ]
+          },
+          "serious": {
+            "source_px": [
+              410,
+              95,
+              717,
+              1424
+            ],
+            "norm": [
+              0.2669,
+              0.0618,
+              0.4668,
+              0.9271
+            ]
+          },
+          "surprised": {
+            "source_px": [
+              410,
+              95,
+              717,
+              1424
+            ],
+            "norm": [
+              0.2669,
+              0.0618,
+              0.4668,
+              0.9271
+            ]
+          }
+        }
+      },
+      "bust": {
+        "anchor_norm": [
+          0.5003,
+          0.2102
+        ],
+        "crop_source_px": [
+          508,
+          62,
+          522,
+          522
+        ],
+        "crop_norm": [
+          0.3307,
+          0.0404,
+          0.3398,
+          0.3398
+        ],
+        "fit": "cover",
+        "side_px": 522
+      },
+      "legacy": {
+        "sprite_norm": [
+          408,
+          93,
+          721,
+          1428
+        ],
+        "bust_crop": [
+          590,
+          50,
+          471,
+          471
+        ]
+      }
+    },
+    "shangguanzhixing": {
+      "aliases": [
+        "vn3_shangguanzhixing"
+      ],
+      "protag": false,
+      "height_cm": 178,
+      "order": 1,
+      "display_name": "上官知行",
+      "source": {
+        "width": 1536,
+        "height": 1536,
+        "neutral": "images/chr/shangguanzhixing/shangguanzhixing_neutral.png"
+      },
+      "bbox": {
+        "source_px": [
+          135,
+          95,
+          1270,
+          1424
+        ],
+        "norm": [
+          0.0879,
+          0.0618,
+          0.8268,
+          0.9271
+        ],
+        "per_expr": {
+          "angry": {
+            "source_px": [
+              135,
+              95,
+              1270,
+              1424
+            ],
+            "norm": [
+              0.0879,
+              0.0618,
+              0.8268,
+              0.9271
+            ]
+          },
+          "confident": {
+            "source_px": [
+              135,
+              95,
+              1270,
+              1424
+            ],
+            "norm": [
+              0.0879,
+              0.0618,
+              0.8268,
+              0.9271
+            ]
+          },
+          "neutral": {
+            "source_px": [
+              135,
+              95,
+              1270,
+              1424
+            ],
+            "norm": [
+              0.0879,
+              0.0618,
+              0.8268,
+              0.9271
+            ]
+          },
+          "sad": {
+            "source_px": [
+              135,
+              95,
+              1270,
+              1424
+            ],
+            "norm": [
+              0.0879,
+              0.0618,
+              0.8268,
+              0.9271
+            ]
+          },
+          "serious": {
+            "source_px": [
+              135,
+              95,
+              1270,
+              1424
+            ],
+            "norm": [
+              0.0879,
+              0.0618,
+              0.8268,
+              0.9271
+            ]
+          },
+          "surprised": {
+            "source_px": [
+              135,
+              95,
+              1270,
+              1424
+            ],
+            "norm": [
+              0.0879,
+              0.0618,
+              0.8268,
+              0.9271
+            ]
+          }
+        }
+      },
+      "bust": {
+        "anchor_norm": [
+          0.5013,
+          0.2102
+        ],
+        "crop_source_px": [
+          509,
+          62,
+          522,
+          522
+        ],
+        "crop_norm": [
+          0.3314,
+          0.0404,
+          0.3398,
+          0.3398
+        ],
+        "fit": "cover",
+        "side_px": 522
+      },
+      "legacy": {
+        "sprite_norm": [
+          133,
+          93,
+          1275,
+          1428
+        ],
+        "bust_crop": [
+          918,
+          59,
+          380,
+          380
+        ]
+      }
+    },
+    "shaozhengping": {
+      "aliases": [
+        "vn3_shaozhengping"
+      ],
+      "protag": false,
+      "height_cm": 195,
+      "order": 4,
+      "display_name": "邵正平",
+      "source": {
+        "width": 1536,
+        "height": 1536,
+        "neutral": "images/chr/shaozhengping/shaozhengping_neutral.png"
+      },
+      "bbox": {
+        "source_px": [
+          0,
+          96,
+          1536,
+          1421
+        ],
+        "norm": [
+          0.0,
+          0.0625,
+          1.0,
+          0.9251
+        ],
+        "per_expr": {
+          "angry": {
+            "source_px": [
+              0,
+              98,
+              1536,
+              1419
+            ],
+            "norm": [
+              0.0,
+              0.0638,
+              1.0,
+              0.9238
+            ]
+          },
+          "confident": {
+            "source_px": [
+              0,
+              96,
+              1536,
+              1421
+            ],
+            "norm": [
+              0.0,
+              0.0625,
+              1.0,
+              0.9251
+            ]
+          },
+          "neutral": {
+            "source_px": [
+              0,
+              96,
+              1536,
+              1421
+            ],
+            "norm": [
+              0.0,
+              0.0625,
+              1.0,
+              0.9251
+            ]
+          },
+          "sad": {
+            "source_px": [
+              0,
+              96,
+              1536,
+              1421
+            ],
+            "norm": [
+              0.0,
+              0.0625,
+              1.0,
+              0.9251
+            ]
+          },
+          "serious": {
+            "source_px": [
+              0,
+              96,
+              1536,
+              1421
+            ],
+            "norm": [
+              0.0,
+              0.0625,
+              1.0,
+              0.9251
+            ]
+          },
+          "surprised": {
+            "source_px": [
+              0,
+              96,
+              1536,
+              1421
+            ],
+            "norm": [
+              0.0,
+              0.0625,
+              1.0,
+              0.9251
+            ]
+          }
+        }
+      },
+      "bust": {
+        "anchor_norm": [
+          0.5,
+          0.2105
+        ],
+        "crop_source_px": [
+          507,
+          62,
+          522,
+          522
+        ],
+        "crop_norm": [
+          0.3301,
+          0.0404,
+          0.3398,
+          0.3398
+        ],
+        "fit": "cover",
+        "side_px": 522
+      },
+      "legacy": {
+        "sprite_norm": [
+          0,
+          94,
+          1536,
+          1426
+        ],
+        "bust_crop": [
+          512,
+          39,
+          601,
+          601
+        ]
+      }
+    },
+    "wenjingchuan": {
+      "aliases": [
+        "vn3_wenjingchuan"
+      ],
+      "protag": false,
+      "height_cm": 175,
+      "order": 2,
+      "display_name": "温景川",
+      "source": {
+        "width": 1536,
+        "height": 1536,
+        "neutral": "images/chr/wenjingchuan/wenjingchuan_neutral.png"
+      },
+      "bbox": {
+        "source_px": [
+          520,
+          94,
+          498,
+          1425
+        ],
+        "norm": [
+          0.3385,
+          0.0612,
+          0.3242,
+          0.9277
+        ],
+        "per_expr": {
+          "angry": {
+            "source_px": [
+              520,
+              94,
+              498,
+              1425
+            ],
+            "norm": [
+              0.3385,
+              0.0612,
+              0.3242,
+              0.9277
+            ]
+          },
+          "confident": {
+            "source_px": [
+              520,
+              94,
+              498,
+              1425
+            ],
+            "norm": [
+              0.3385,
+              0.0612,
+              0.3242,
+              0.9277
+            ]
+          },
+          "neutral": {
+            "source_px": [
+              520,
+              94,
+              498,
+              1425
+            ],
+            "norm": [
+              0.3385,
+              0.0612,
+              0.3242,
+              0.9277
+            ]
+          },
+          "sad": {
+            "source_px": [
+              520,
+              94,
+              498,
+              1425
+            ],
+            "norm": [
+              0.3385,
+              0.0612,
+              0.3242,
+              0.9277
+            ]
+          },
+          "serious": {
+            "source_px": [
+              520,
+              94,
+              498,
+              1425
+            ],
+            "norm": [
+              0.3385,
+              0.0612,
+              0.3242,
+              0.9277
+            ]
+          },
+          "surprised": {
+            "source_px": [
+              520,
+              94,
+              498,
+              1425
+            ],
+            "norm": [
+              0.3385,
+              0.0612,
+              0.3242,
+              0.9277
+            ]
+          }
+        }
+      },
+      "bust": {
+        "anchor_norm": [
+          0.5007,
+          0.2096
+        ],
+        "crop_source_px": [
+          508,
+          61,
+          522,
+          522
+        ],
+        "crop_norm": [
+          0.3307,
+          0.0397,
+          0.3398,
+          0.3398
+        ],
+        "fit": "cover",
+        "side_px": 522
+      },
+      "legacy": {
+        "sprite_norm": [
+          517,
+          91,
+          503,
+          1430
+        ],
+        "bust_crop": [
+          581,
+          58,
+          380,
+          380
+        ]
+      }
+    },
+    "wenshaoting": {
+      "aliases": [
+        "vn3_wenshaoting"
+      ],
+      "protag": false,
+      "height_cm": 185,
+      "order": 6,
+      "display_name": "闻绍庭",
+      "source": {
+        "width": 1536,
+        "height": 1536,
+        "neutral": "images/chr/wenshaoting/wenshaoting_neutral.png"
+      },
+      "bbox": {
+        "source_px": [
+          492,
+          94,
+          553,
+          1425
+        ],
+        "norm": [
+          0.3203,
+          0.0612,
+          0.36,
+          0.9277
+        ],
+        "per_expr": {
+          "angry": {
+            "source_px": [
+              492,
+              94,
+              553,
+              1425
+            ],
+            "norm": [
+              0.3203,
+              0.0612,
+              0.36,
+              0.9277
+            ]
+          },
+          "confident": {
+            "source_px": [
+              492,
+              95,
+              553,
+              1424
+            ],
+            "norm": [
+              0.3203,
+              0.0618,
+              0.36,
+              0.9271
+            ]
+          },
+          "neutral": {
+            "source_px": [
+              492,
+              94,
+              553,
+              1425
+            ],
+            "norm": [
+              0.3203,
+              0.0612,
+              0.36,
+              0.9277
+            ]
+          },
+          "sad": {
+            "source_px": [
+              492,
+              94,
+              553,
+              1425
+            ],
+            "norm": [
+              0.3203,
+              0.0612,
+              0.36,
+              0.9277
+            ]
+          },
+          "serious": {
+            "source_px": [
+              492,
+              95,
+              553,
+              1424
+            ],
+            "norm": [
+              0.3203,
+              0.0618,
+              0.36,
+              0.9271
+            ]
+          },
+          "surprised": {
+            "source_px": [
+              492,
+              94,
+              553,
+              1425
+            ],
+            "norm": [
+              0.3203,
+              0.0612,
+              0.36,
+              0.9277
+            ]
+          }
+        }
+      },
+      "bust": {
+        "anchor_norm": [
+          0.5003,
+          0.2096
+        ],
+        "crop_source_px": [
+          508,
+          61,
+          522,
+          522
+        ],
+        "crop_norm": [
+          0.3307,
+          0.0397,
+          0.3398,
+          0.3398
+        ],
+        "fit": "cover",
+        "side_px": 522
+      },
+      "legacy": {
+        "sprite_norm": [
+          490,
+          92,
+          557,
+          1429
+        ],
+        "bust_crop": [
+          521,
+          51,
+          455,
+          455
+        ]
+      }
+    },
+    "yelang": {
+      "aliases": [
+        "vn3_yelang"
+      ],
+      "protag": false,
+      "height_cm": 180,
+      "order": 7,
+      "display_name": "叶朗",
+      "source": {
+        "width": 1536,
+        "height": 1536,
+        "neutral": "images/chr/yelang/yelang_neutral.png"
+      },
+      "bbox": {
+        "source_px": [
+          547,
+          94,
+          442,
+          1424
+        ],
+        "norm": [
+          0.3561,
+          0.0612,
+          0.2878,
+          0.9271
+        ],
+        "per_expr": {
+          "angry": {
+            "source_px": [
+              547,
+              94,
+              442,
+              1424
+            ],
+            "norm": [
+              0.3561,
+              0.0612,
+              0.2878,
+              0.9271
+            ]
+          },
+          "confident": {
+            "source_px": [
+              547,
+              94,
+              442,
+              1424
+            ],
+            "norm": [
+              0.3561,
+              0.0612,
+              0.2878,
+              0.9271
+            ]
+          },
+          "neutral": {
+            "source_px": [
+              547,
+              94,
+              442,
+              1424
+            ],
+            "norm": [
+              0.3561,
+              0.0612,
+              0.2878,
+              0.9271
+            ]
+          },
+          "sad": {
+            "source_px": [
+              547,
+              94,
+              442,
+              1424
+            ],
+            "norm": [
+              0.3561,
+              0.0612,
+              0.2878,
+              0.9271
+            ]
+          },
+          "serious": {
+            "source_px": [
+              547,
+              94,
+              442,
+              1424
+            ],
+            "norm": [
+              0.3561,
+              0.0612,
+              0.2878,
+              0.9271
+            ]
+          },
+          "surprised": {
+            "source_px": [
+              547,
+              94,
+              442,
+              1424
+            ],
+            "norm": [
+              0.3561,
+              0.0612,
+              0.2878,
+              0.9271
+            ]
+          }
+        }
+      },
+      "bust": {
+        "anchor_norm": [
+          0.5,
+          0.2095
+        ],
+        "crop_source_px": [
+          507,
+          61,
+          522,
+          522
+        ],
+        "crop_norm": [
+          0.3301,
+          0.0397,
+          0.3398,
+          0.3398
+        ],
+        "fit": "cover",
+        "side_px": 522
+      },
+      "legacy": {
+        "sprite_norm": [
+          545,
+          92,
+          446,
+          1428
+        ],
+        "bust_crop": [
+          518,
+          58,
+          380,
+          380
+        ]
+      }
+    },
+    "yuepeng": {
+      "aliases": [
+        "vn3_yuepeng"
+      ],
+      "protag": false,
+      "height_cm": 190,
+      "order": 5,
+      "display_name": "岳鹏",
+      "source": {
+        "width": 1536,
+        "height": 1536,
+        "neutral": "images/chr/yuepeng/yuepeng_neutral.png"
+      },
+      "bbox": {
+        "source_px": [
+          405,
+          94,
+          725,
+          1424
+        ],
+        "norm": [
+          0.2637,
+          0.0612,
+          0.472,
+          0.9271
+        ],
+        "per_expr": {
+          "angry": {
+            "source_px": [
+              405,
+              94,
+              725,
+              1424
+            ],
+            "norm": [
+              0.2637,
+              0.0612,
+              0.472,
+              0.9271
+            ]
+          },
+          "confident": {
+            "source_px": [
+              405,
+              94,
+              725,
+              1424
+            ],
+            "norm": [
+              0.2637,
+              0.0612,
+              0.472,
+              0.9271
+            ]
+          },
+          "neutral": {
+            "source_px": [
+              405,
+              94,
+              725,
+              1424
+            ],
+            "norm": [
+              0.2637,
+              0.0612,
+              0.472,
+              0.9271
+            ]
+          },
+          "sad": {
+            "source_px": [
+              405,
+              94,
+              725,
+              1424
+            ],
+            "norm": [
+              0.2637,
+              0.0612,
+              0.472,
+              0.9271
+            ]
+          },
+          "serious": {
+            "source_px": [
+              405,
+              94,
+              725,
+              1424
+            ],
+            "norm": [
+              0.2637,
+              0.0612,
+              0.472,
+              0.9271
+            ]
+          },
+          "surprised": {
+            "source_px": [
+              405,
+              94,
+              725,
+              1424
+            ],
+            "norm": [
+              0.2637,
+              0.0612,
+              0.472,
+              0.9271
+            ]
+          }
+        }
+      },
+      "bust": {
+        "anchor_norm": [
+          0.4997,
+          0.2095
+        ],
+        "crop_source_px": [
+          506,
+          61,
+          522,
+          522
+        ],
+        "crop_norm": [
+          0.3294,
+          0.0397,
+          0.3398,
+          0.3398
+        ],
+        "fit": "cover",
+        "side_px": 522
+      },
+      "legacy": {
+        "sprite_norm": [
+          403,
+          91,
+          730,
+          1429
+        ],
+        "bust_crop": [
+          500,
+          35,
+          620,
+          620
+        ]
+      }
+    }
+  }
+}
